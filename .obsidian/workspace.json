@@ -1,0 +1,252 @@
+{
+  "main": {
+    "id": "16722a51b6ad8ea1",
+    "type": "split",
+    "children": [
+      {
+        "id": "148dc81fcbe79bdb",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "96c5743fac830cbf",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nouvel onglet"
+            }
+          }
+        ]
+      },
+      {
+        "id": "2f26d57dd2da52f3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "044d45b96548a862",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vue graphique"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "dbbc460ca1c29e7d",
+    "type": "split",
+    "children": [
+      {
+        "id": "c21d22291174c713",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "204ad68ec6e09c59",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorateur de fichiers"
+            }
+          },
+          {
+            "id": "d8407f837e3bc78b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Rechercher"
+            }
+          },
+          {
+            "id": "8b82eb1e671e1cd3",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Signets"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "a67d05a494cb2230",
+    "type": "split",
+    "children": [
+      {
+        "id": "d0483c1b8660db11",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "34c3ee4a4cf02780",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Bienvenue.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Rétrolien pour Bienvenue"
+            }
+          },
+          {
+            "id": "f3c2025589fae58a",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Bienvenue.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Liens sortants de Bienvenue"
+            }
+          },
+          {
+            "id": "db8e6787d91ca0d3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Mots-clés"
+            }
+          },
+          {
+            "id": "96b287d5a700707b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Toutes les propriétés"
+            }
+          },
+          {
+            "id": "0c0104afb7138f74",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Bienvenue.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Plan de Bienvenue"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Ouvrir le sélecteur rapide": false,
+      "graph:Ouvrir la vue graphique": false,
+      "canvas:Créer une nouvelle toile": false,
+      "daily-notes:Ouvrir la note quotidienne": false,
+      "templates:Insérer le modèle": false,
+      "command-palette:Ouvrir la palette de commandes": false,
+      "bases:Créer une nouvelle base": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "044d45b96548a862",
+  "lastOpenFiles": [
+    "Cours/INGENIEUR/projet/Projet.canvas",
+    "Cours/Géo/Géo.md",
+    "Cours/Géo/géo theme 2.md",
+    "Cours/Géo/geo theme 1.md",
+    "Cours/Géo",
+    "Cours/IDD/Bastien/electricité/PDF/Le panneau photovoltaïque(professeur).pdf",
+    "Cours/IDD/Bastien/electricité/PDF",
+    "Cours/IDD/Bastien/electricité/panneau photovoltaïque.md",
+    "Cours/IDD/Bastien/electricité/electricité.md",
+    "Cours/IDD/ETLV/THE ART OF PROMPTIN WITH AI.md",
+    "Cours/IDD/ETLV/fonctionnement prompt.canvas",
+    "Cours/IDD/ETLV/ETLV.md",
+    "Cours/IDD/Bastien/electricité",
+    "Cours/IDD/ETLV",
+    "Cours/IDD/IDD.md",
+    "Cours/IDD/Bastien",
+    "Cours/IDD",
+    "Cours/INGENIEUR/projet/files/Snapchat-74656033.jpg",
+    "Cours/INGENIEUR/projet/files/Snapchat-606382318.jpg",
+    "Cours/INGENIEUR/projet/files/Snapchat-1929547113.jpg",
+    "Cours/INGENIEUR/projet/files/rn_image_picker_lib_temp_d5abd600-5dd0-42e7-819a-13993b258039.jpg",
+    "Cours/INGENIEUR/projet/files/rn_image_picker_lib_temp_0d6228f7-c1eb-4821-b997-e3e2164b7e0c.jpg",
+    "Cours/INGENIEUR/projet/files/Snapchat-1852662734.jpg",
+    "Cours/INGENIEUR/projet/files/o7Ngn.jpg",
+    "Cours/INGENIEUR/projet/files/48 dent.pdf",
+    "Cours/INGENIEUR/projet/files/12 dent.pdf",
+    "Cours/INGENIEUR/projet/files/présentation oral matthieu paul titouan.pdf",
+    "Cours/INGENIEUR/projet/DM/Capture_decran_2026-04-27_191956.png",
+    "Cours/INGENIEUR/projet/DM/Capture_decran_2026-04-27_183928.png",
+    "Cours/INGENIEUR/Application des forces.md",
+    "Cours/INGENIEUR/INGENIEUR.md",
+    "Cours/HISTOIRE/Theme 3 histoire (colonisation).md",
+    "Cours/HISTOIRE/Theme 4 histoire (WWI).md",
+    "Cours/HISTOIRE/HISTOIRE.md",
+    "Cours/Francais/lecture linéaire/on ne badine pas avec l'amour.md",
+    "Cours/Francais/lecture linéaire/le dormeur du val.md",
+    "Cours/Francais/lecture linéaire/le crapaud.md",
+    "Cours/Francais/lecture linéaire/texte ( le chant des partisant ).md",
+    "Cours/Francais/lecture linéaire/servitude.md",
+    "Cours/Francais/Manon lescaut/Fresque manon lescaut.md",
+    "Cours/Francais/Manon lescaut/Manon LESCAUT.md",
+    "Cours/Francais/methodologie/methodologie.md",
+    "Cours/Francais/methodologie/méthodologie essai contraction.md",
+    "Cours/Francais/methodologie/methodologie commentaire.md",
+    "Cours/Francais/methodologie/méthodologie écrit bac de français.md",
+    "Cours/Francais/methodologie/méthodologie orale de français.md",
+    "INGENIEUR/projet/Projet.canvas",
+    "Sans titre.canvas",
+    "INGENIEUR/projet/files/Snapchat-74656033.jpg",
+    "IDD/ETLV/fonctionnement prompt.canvas"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"921b7162cce75591","type":"text","text":"LLM's\n","x":-80,"y":-30,"width":250,"height":60},
+		{"id":"9e88854aa227c89c","type":"text","text":"OUTPUT\n(code, game, text)","x":240,"y":-30,"width":250,"height":60},
+		{"id":"a01d4af169ee9f1a","type":"text","text":"INPUT \n(your prompt)","x":-400,"y":-30,"width":250,"height":60},
+		{"id":"89afae787ee8f1f4","x":-80,"y":-300,"width":250,"height":60,"type":"text","text":"[[THE ART OF PROMPTIN WITH AI]]\n\n"}
+	],
+	"edges":[
+		{"id":"0310361d87f4c428","fromNode":"a01d4af169ee9f1a","fromSide":"right","toNode":"921b7162cce75591","toSide":"left"},
+		{"id":"4a91cb0ab58ca9d5","fromNode":"921b7162cce75591","fromSide":"right","toNode":"9e88854aa227c89c","toSide":"left"}
+	]
+}
