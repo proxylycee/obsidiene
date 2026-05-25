@@ -4,22 +4,6 @@
     "type": "split",
     "children": [
       {
-        "id": "148dc81fcbe79bdb",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "96c5743fac830cbf",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nouvel onglet"
-            }
-          }
-        ]
-      },
-      {
         "id": "2f26d57dd2da52f3",
         "type": "tabs",
         "children": [
@@ -198,7 +182,18 @@
   },
   "active": "044d45b96548a862",
   "lastOpenFiles": [
+    "Sans titre.canvas",
+    "Cours/Francais/lecture linéaire/texte ( rever pur l'hiver ).md",
+    "Cours/Francais/lecture linéaire/PDF/texte ( rever pur l'hiver ).pdf",
+    "Cours/INGENIEUR/Application des forces.md",
+    "Cours/INGENIEUR/projet/files/rn_image_picker_lib_temp_d5abd600-5dd0-42e7-819a-13993b258039.jpg",
+    "Cours/INGENIEUR/projet/files/rn_image_picker_lib_temp_0d6228f7-c1eb-4821-b997-e3e2164b7e0c.jpg",
+    "Cours/INGENIEUR/projet/files/présentation oral matthieu paul titouan.pdf",
+    "Cours/INGENIEUR/projet/files/Snapchat-74656033.jpg",
+    "Cours/INGENIEUR/projet/DM/Capture_decran_2026-04-27_183928.png",
+    "Cours/INGENIEUR/projet/DM/Capture_decran_2026-04-27_191956.png",
     "Cours/INGENIEUR/projet/Projet.canvas",
+    "Cours/Francais/methodologie/méthodologie écrit bac de français.md",
     "Cours/Géo/Géo.md",
     "Cours/Géo/géo theme 2.md",
     "Cours/Géo/geo theme 1.md",
@@ -215,19 +210,11 @@
     "Cours/IDD/IDD.md",
     "Cours/IDD/Bastien",
     "Cours/IDD",
-    "Cours/INGENIEUR/projet/files/Snapchat-74656033.jpg",
     "Cours/INGENIEUR/projet/files/Snapchat-606382318.jpg",
     "Cours/INGENIEUR/projet/files/Snapchat-1929547113.jpg",
-    "Cours/INGENIEUR/projet/files/rn_image_picker_lib_temp_d5abd600-5dd0-42e7-819a-13993b258039.jpg",
-    "Cours/INGENIEUR/projet/files/rn_image_picker_lib_temp_0d6228f7-c1eb-4821-b997-e3e2164b7e0c.jpg",
     "Cours/INGENIEUR/projet/files/Snapchat-1852662734.jpg",
     "Cours/INGENIEUR/projet/files/o7Ngn.jpg",
     "Cours/INGENIEUR/projet/files/48 dent.pdf",
-    "Cours/INGENIEUR/projet/files/12 dent.pdf",
-    "Cours/INGENIEUR/projet/files/présentation oral matthieu paul titouan.pdf",
-    "Cours/INGENIEUR/projet/DM/Capture_decran_2026-04-27_191956.png",
-    "Cours/INGENIEUR/projet/DM/Capture_decran_2026-04-27_183928.png",
-    "Cours/INGENIEUR/Application des forces.md",
     "Cours/INGENIEUR/INGENIEUR.md",
     "Cours/HISTOIRE/Theme 3 histoire (colonisation).md",
     "Cours/HISTOIRE/Theme 4 histoire (WWI).md",
@@ -242,11 +229,7 @@
     "Cours/Francais/methodologie/methodologie.md",
     "Cours/Francais/methodologie/méthodologie essai contraction.md",
     "Cours/Francais/methodologie/methodologie commentaire.md",
-    "Cours/Francais/methodologie/méthodologie écrit bac de français.md",
-    "Cours/Francais/methodologie/méthodologie orale de français.md",
-    "INGENIEUR/projet/Projet.canvas",
-    "Sans titre.canvas",
-    "INGENIEUR/projet/files/Snapchat-74656033.jpg",
-    "IDD/ETLV/fonctionnement prompt.canvas"
+    "Cours/INGENIEUR/projet/Projet.canvas",
+    "Cours/IDD/ETLV/fonctionnement prompt.canvas"
   ]
 }
